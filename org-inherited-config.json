@@ -3,7 +3,6 @@
   "assignees": [
     "MattKobayashi"
   ],
-  "automerge": true,
   "customManagers": [
     {
       "customType": "regex",
