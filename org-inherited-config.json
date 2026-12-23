@@ -3,6 +3,7 @@
   "assignees": [
     "MattKobayashi"
   ],
+  "automerge": true,
   "customManagers": [
     {
       "customType": "regex",
@@ -40,7 +41,7 @@
       ".*\\.py"
     ]
   },
-  "platformAutomerge": true,
+  "platformAutomerge": false,
   "pre-commit": {
     "enabled": true
   },
